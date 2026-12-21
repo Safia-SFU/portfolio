@@ -1,5 +1,21 @@
 [
     {
+        "title": "The Cost of Getting Sick",
+        "year": 2026,
+        "image": "images/Cost-of-getting-sick.png",
+        "description": "An interactive data story exploring the paradox of global health progress alongside persistent financial hardship of healthcare across regions and income groups.",
+        "url": "https://safia-sfu.github.io/Global-Health-Explorer/"
+    },
+
+    {
+    "title": "Personalized Recipe Recommendations: Relevance, Nutrition & Convenience",
+    "year": "2026",
+    "description": "A machine learning project comparing recommendation models to identify recipes that users are likely to enjoy while also considering health and convenience factors.",
+    "image": "images/food-recommendation.png",
+    "url": "https://safia-sfu.github.io/Food-Recommendation-System/"
+    },
+        
+    {
         "title": "Bikewatching",
         "year": 2026,
         "image": "images/bikewatching.png",
@@ -40,41 +56,7 @@
         "image": "images/weather-risk.png",
         "description": "A Python command-line application that calculates heat index and wind chill using NOAA formulas to assess weather-related risks through interactive user inputs.",
         "url": "https://github.com/SafiaSFU/Weather_Risk_Calculator"
-    },
-    {
-        "title": "Perspiciatis voluptates accusamus excepturi.",
-        "year": 2024,
-        "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-        "description": "At accusamus corrupti perferendis beatae est voluptatem architecto eaque! Aut eaque ad unde commodi doloremque autem excepturi optio magni voluptas maiores vitae aspernatur alias, temporibus eligendi quos nulla! Voluptate, assumenda?"
-    },
-    {
-        "title": "Fugit neque provident voluptatibus.",
-        "year": 2024,
-        "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-        "description": "Doloribus debitis, aperiam nihil commodi voluptatum perferendis laudantium, accusantium laborum veniam aliquam earum numquam temporibus asperiores assumenda dolores. Illo blanditiis totam, eaque quibusdam saepe amet at necessitatibus tempore harum autem?"
-    },
-    {
-        "title": "Quas ab a doloremque!",
-        "year": 2024,
-        "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-        "description": "Sequi omnis facere eligendi molestiae vitae laboriosam quasi porro, quas commodi? Facilis numquam cum, fuga ut expedita minima nulla odio tenetur similique odit amet eius id veniam maxime quam est?"
-    },
-    {
-        "title": "Facere minima itaque repellat?",
-        "year": 2023,
-        "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-        "description": "Ipsum voluptatem animi unde velit, nostrum natus, temporibus error magnam at nesciunt sed eligendi nisi quod alias, vitae optio! Earum perferendis nihil distinctio architecto ullam atque maiores veritatis eaque culpa?"
-    },
-    {
-        "title": "Rerum eaque reprehenderit asperiores.",
-        "year": 2023,
-        "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-        "description": "Tempora exercitationem aut non provident nisi deleniti accusantium illum aperiam consequuntur laboriosam esse, commodi aliquid sequi saepe, quia fuga quod iste enim in odit numquam harum ea quae? Qui, odit."
-    },
-    {
-        "title": "Beatae sit rem quidem.",
-        "year": 2022,
-        "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-        "description": "Molestias dignissimos totam et placeat. Nemo eius dolore sequi! Necessitatibus amet mollitia similique distinctio dolorem minima voluptates nihil aperiam labore blanditiis neque debitis dicta explicabo, deserunt numquam ad autem corporis?"
     }
+ 
+
 ]
