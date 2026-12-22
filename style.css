@@ -109,7 +109,7 @@ h1, h2, h3, h4, h5, h6 {line-height: 1.1; text-wrap: balance;}
 .resume section:first-of-type p { text-align: justify; }
 
 /* Overall CV Layout: Set maximum width and center the content */
-.resume { max-width: 75ch; margin-inline:auto;}
+.resume { max-width: 90ch; margin-inline:auto;}
 
 /* Main CV Title: Adjust size and bottom spacing */
 .resume h1 { font-size: 300%; margin-bottom: 0.5em; }
@@ -135,7 +135,10 @@ h1, h2, h3, h4, h5, h6 {line-height: 1.1; text-wrap: balance;}
 /* Institution Names Within Entries: Adjust vertical spacing */
 .resume article h4 { margin-top: 0.2em; margin-bottom: 0.2em; }
 
-
+.resume .thesis {
+    font-style: italic;
+    color: var(--color-text-muted, inherit);
+}
 
 
 /* GitHub Profile Stats */
